@@ -1,0 +1,786 @@
+/*GERAL*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: "Poppins", sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wgth@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;&display=swap');
+
+
+
+
+body {
+    background-color: #ffffff;
+    height: 100vh;
+}
+
+.interface {
+    max-width: 1680px;
+    margin: 0 auto;
+}
+
+.flex {
+    display: flex;
+}
+
+.btn-contato button {
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #D3AF37;
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+button:hover,
+form .btn-enviar input:hover {
+    box-shadow: 0px 0px 8px #D3AF37;
+    transform: scale(1.06);
+    background-color: #f7d35e;
+}
+
+h2.titulo {
+    color: rgb(0, 0, 0);
+    font-size: 38px;
+    text-align: center;
+}
+
+h2.titulo span {
+    color: #D3AF37;
+}
+
+.btnsocial button {
+    width: 50px;
+    height: 40px;
+    border-radius: 30px;
+    border: none;
+    background-color: #D3AF37;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: 0.4s ease;
+}
+
+/*CABEÇALHO*/
+
+header {
+    padding: 40px 40px;
+}
+
+header>.interface {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    color: rgb(97, 97, 97);
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.4s ease;
+}
+
+header a:hover {
+    color: #000000;
+    transform: scale(1.07);
+}
+
+header nav.menu-desktop ul {
+    list-style-type: none;
+}
+
+header nav.menu-desktop ul li {
+    display: inline-block;
+    padding: 0 40px;
+}
+
+/* MAIN */
+
+section .toposite {
+    padding: 40px 4%;
+}
+
+.toposite .flex {
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+    padding: 80px 100px;
+}
+
+.toposite h1 {
+    color: rgb(0, 0, 0);
+    font-size: 36px;
+    line-height: 30px;
+}
+
+.toposite .txttoposite h1 span {
+    color: #D3AF37;
+}
+
+.toposite .txttoposite p {
+    color: rgb(0, 0, 0);
+    margin: 40px 0px;
+}
+
+.toposite .imgtoposite {
+    position: relative;
+    animation: imgflutuante 2s ease-in-out infinite alternate;
+}
+
+
+@keyframes imgflutuante {
+    0% {
+        top: 0;
+    }
+
+    100% {
+        top: 30px;
+    }
+}
+
+
+/*ESPECIALIDADES*/
+
+section.especialidades {
+    padding: 40px 40px;
+    margin-top: 80px;
+}
+
+section.especialidades .flex {
+    gap: 60px;
+}
+
+.especialidades .especialidadesbox {
+    color: rgb(0, 0, 0);
+    padding: 40px;
+    margin-top: 45px;
+    border-radius: 20px;
+    transition: 0.4s ease;
+    background-color: rgb(224, 224, 224);
+}
+
+.especialidades .especialidadesbox:hover {
+    transform: scale(1.09);
+    box-shadow: 0 0 8px rgb(0, 0, 0);
+}
+
+.especialidades .especialidadesbox h3 {
+    font-size: 30px;
+    margin: 15px 0px;
+}
+
+/*SOBRE*/
+
+section.sobre {
+    padding: 40px 40px;
+    margin-top: 250px;
+}
+
+section.sobre .flex {
+    gap: 60px;
+    align-items: center;
+}
+
+.sobre .txtsobre {
+    color: rgb(0, 0, 0);
+}
+
+
+.sobre .txtsobre h2 {
+    font-size: 45px;
+    line-height: 40px;
+    margin-bottom: 35px;
+    font-weight: bold;
+}
+
+.sobre .txtsobre h2 span {
+    color: #D3AF37;
+    display: block;
+}
+
+.sobre .txtsobre p {
+    text-align: justify;
+    margin: 20px 0;
+}
+
+.borda2 {
+    box-shadow: 0 0 40px 5px rgba(255, 255, 255, 0.075);
+}
+
+/*PROJETOS*/
+
+section.projetos {
+    margin-top: 110px;
+    padding: 220px 40px;
+}
+
+.img-port {
+    width: 380px;
+    height: 460px;
+    background-size: cover;
+    background-position: 100% 0%;
+    transition: 5s ease;
+    cursor: pointer;
+    border-radius: 50px;
+    position: relative;
+}
+
+.img-port:hover {
+    background-position: 100% 100%;
+}
+
+section.projetos .flex {
+    gap: 80px;
+    justify-content: center;
+    margin-top: 45px;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000bb;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #D3AF37;
+    opacity: 0;
+    transition: 0.5s ease;
+}
+
+.overlay:hover {
+    opacity: 1;
+}
+
+/*FORMULARIO DE CONTATO*/
+
+section.formulario {
+    margin-top: 60px;
+    padding: 160px 40px;
+    box-shadow: 0 0 40px 5px rgba(255, 255, 255, 0.075);
+
+}
+
+form {
+    max-width: 550px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    background-color:  rgb(243, 243, 243);
+    border: none;
+    outline: none;
+    padding: 15px 20px;
+    border-radius: 15px;
+    color: #000000;
+    font-size: 12px
+}
+
+form textarea {
+    resize: none;
+}
+
+form .btn-enviar {
+    margin-top: 20px;
+    text-align: center;
+}
+
+form .btn-enviar input {
+    width: 90%;
+    background-color: #D3AF37;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    transition: 0.5s ease;
+}
+
+/* RODAPE */
+
+footer {
+    padding: 60px 40px;
+    box-shadow: 0 0 40px 5px rgba(255, 255, 255, 0.075);
+}
+
+footer .flex {
+    justify-content: space-between;
+}
+
+footer .linha-footer p a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+footer .linha-footer {
+    padding: 20px 0;
+}
+
+.borda {
+    border-top: 2px solid #D3AF37;
+}
+
+/* MENU CELULAR */
+.btn-abrir-menu{
+    cursor: pointer;
+}
+
+.menu-mobile{
+    background-color: #111111;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 9999;
+    width: 0%;
+    overflow: hidden;
+    transition: 0.70s ease;
+    cursor: pointer;
+}
+
+.menu-mobile.abrir-menu{
+    width: 70%;
+}
+
+.menu-mobile.abrir-menu ~ .overlay-menu{
+    display: block;
+}
+
+.menu-mobile nav ul{
+    text-align: right;
+}
+
+.menu-mobile .btn-fechar{
+    padding: 20px 20px;
+}
+
+.menu-mobile nav ul li a{
+    color: #d3af37;
+    font-size: 20px;
+    font-weight: 300;
+    padding: 30px;
+    display: block;
+}
+
+.menu-mobile nav ul li a:hover{
+    background-color: #D3AF37;
+    color: #ffffff;
+}
+
+.overlay-menu{
+    background-color: #000000a2;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 8888;
+    display: none;
+}
+
+.btn-abrir-menu, .menu-mobile{
+    opacity: 0;
+}
+
+.botaodarkmode {
+    position: fixed;
+    left: 35px;
+    bottom: 35px;
+    z-index: 10000;
+}
+
+.dark-toggle {
+    width: 56px;
+    height: 56px;
+    border-radius: 20%;
+    border: none;
+    background: #c7c7c7;
+    backdrop-filter: blur(6px);
+    cursor: pointer;
+    padding: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+
+.dark-toggle svg {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 36px;
+    height: 36px;
+    transform: translate(-50%, -50%) rotate(0deg);
+    transform-origin: 50% 50%;
+    transition: transform 2s ease, opacity 160ms linear;
+    will-change: transform, opacity;
+}
+
+
+#sunIcon {
+    opacity: 1;
+    z-index: 2;
+}
+
+#moonIcon {
+    opacity: 0;
+    z-index: 1;
+}
+
+.dark-mode #sunIcon {
+    opacity: 0;
+}
+
+.dark-mode #moonIcon {
+    opacity: 1;
+}
+
+.darkcheck {
+    position: absolute;
+    opacity: 0;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    cursor: pointer;
+    z-index: 10;
+}
+
+
+
+
+
+
+
+body.darkzin{
+    background-color: #1b1b1b;
+}
+
+body.darkzin header a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.4s ease;
+}
+
+body.darkzin header a:hover {
+    color: #D3AF37;
+    transform: scale(1.07);
+}
+
+body.darkzin .btn-contato button{
+    color: white;
+}
+
+body.darkzin .toposite h1{
+    color: white;
+}
+
+body.darkzin .toposite .txttoposite p{
+    color: white;
+}
+
+body.darkzin h2.titulo{
+    color: white;
+}
+
+body.darkzin .especialidades .especialidadesbox{
+    background-color: #272727;
+}
+
+body.darkzin .especialidades .especialidadesbox h3{
+    color: white;
+}
+
+body.darkzin .especialidades .especialidadesbox p{
+    color: white;
+}
+
+body.darkzin .sobre .txtsobre h2{
+    color: white;
+}
+
+
+
+body.darkzin .sobre .txtsobre p{
+    color: white;
+}
+
+body.darkzin .satu {
+    filter: brightness(0) invert(1); 
+}
+
+body.darkzin footer .linha-footer p a{
+    color: white;
+}
+
+
+.menu-mobile .btn-fechar{
+    filter: brightness(0) invert(1);
+}
+
+.btn-abrir-menu{
+    filter: hue-rotate(190deg) saturate(100%) brightness(155%);
+
+}
+
+bod.darkzin .menu-mobile nav ul li a{
+    color: #D3AF37;
+}
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 1100px) {
+    .btn-abrir-menu, .menu-mobile{
+        opacity: 1;
+    }
+    
+    .menu-desktop {
+        display: none;
+    }
+
+    .btn-contato {
+        display: none;
+    }
+
+    .flex {
+        flex-direction: column;
+    }
+
+    .toposite .flex {
+        flex-direction: column-reverse;
+    }
+
+    .img-port {
+        margin-left: 40px;
+    }
+
+    section.toposite {
+        padding: 20px 8%;
+    }
+
+    .toposite h1 {
+        font-size: 35px;
+    }
+
+    .toposite .imgtoposite img {
+        width: 400px;
+        height: 400px;
+        margin-bottom: 80px;
+        
+    }
+
+    section.toposite .flex {
+        gap: 40px;
+    }
+
+    section.especialidades {
+        padding: 40px 8%;
+    }
+
+    h2.titulo {
+        font-size: 35px;
+        margin-top: -100px;
+    }
+
+    section.sobre {
+        padding: 40px 8%;
+        text-align: center;
+    }
+
+    section.sobre .flex {
+        flex-direction: column-reverse;
+    }
+
+    section.portfolio {
+        padding: 80px 8%;
+    }
+
+    footer .flex{
+            flex-direction: row;
+    }
+
+}
+
+
+:root {
+    --custom-glow-hue: 45deg;
+    --custom-shadow-hue: 45deg;
+    --custom-spring-easing: linear(
+        0, 0.002, 0.01 0.9%, 0.038 1.8%, 0.156, 0.312 5.8%, 0.789 11.1%, 1.015 14.2%,
+        1.096, 1.157, 1.199, 1.224 20.3%, 1.231, 1.231, 1.226, 1.214 24.6%,
+        1.176 26.9%, 1.057 32.6%, 1.007 35.5%, 0.984, 0.968, 0.956, 0.949 42%,
+        0.946 44.1%, 0.95 46.5%, 0.998 57.2%, 1.007, 1.011 63.3%, 1.012 68.3%,
+        0.998 84%, 1
+    );
+    --custom-spring-duration: 1.33s;
+    --bg: #000;
+}
+
+@property --custom-shimmer {
+    syntax: "<angle>";
+    inherits: false;
+    initial-value: 33deg;
+}
+
+@keyframes custom-shimmer {
+    0% {
+        --custom-shimmer: 0deg;
+    }
+    100% {
+        --custom-shimmer: 360deg;
+    }
+}
+
+@keyframes custom-shine {
+    0% {
+        opacity: 0;
+    }
+    15% {
+        opacity: 1;
+    }
+    55% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+
+@keyframes custom-text {
+    0% {
+        background-position: 100% center;
+    }
+    100% {
+        background-position: -100% center;
+    }
+}
+
+.custom-button {
+    --custom-inset: 40px;
+
+    color: var(--bg);
+    font-weight: 600;
+    background-image: linear-gradient(
+        315deg,
+        #fae25c -10%,
+        #f1d94d 50%,
+        #FFD700 110%
+    );
+    padding: 0.8em 1.4em;
+    position: relative;
+    isolation: isolate;
+    box-shadow: 0 2px 3px 1px hsl(var(--custom-glow-hue) 50% 20% / 50%), inset 0 -10px 20px -10px hsla(var(--custom-shadow-hue), 10%, 90%, 95%);
+    border-radius: 0.66em;
+    scale: 1;
+    transition: all var(--custom-spring-duration) var(--custom-spring-easing);
+}
+
+.custom-button:hover:not(:active),
+.custom-button.active {
+    transition-duration: calc(var(--custom-spring-duration) * 0.5);
+    scale: 1.005;
+    box-shadow: 0 4px 8px -2px hsl(var(--custom-glow-hue) 50% 20% / 50%), inset 0 0 0 transparent;
+}
+
+.custom-button:active {
+    scale: 1.1;
+    transition-duration: calc(var(--custom-spring-duration) * 0.5);
+}
+
+.custom-shimmer {
+    position: absolute;
+    inset: calc(var(--custom-inset) * -1);
+    border-radius: inherit;
+    pointer-events: none;
+    mask-image: conic-gradient(
+        from var(--custom-shimmer, 0deg),
+        transparent 0%,
+        transparent 20%,
+        black 36%,
+        black 45%,
+        transparent 50%,
+        transparent 70%,
+        black 85%,
+        black 95%,
+        transparent 100%
+    );
+    mask-size: cover;
+    mix-blend-mode: plus-lighter;
+    animation: custom-shimmer 1s linear infinite both;
+}
+
+.custom-button:hover .custom-shimmer::before,
+.custom-button:hover .custom-shimmer::after,
+.custom-button.active .custom-shimmer::before,
+.custom-button.active .custom-shimmer::after {
+    opacity: 1;
+    animation: custom-shine 1.2s ease-in 1 forwards;
+}
+
+.custom-shimmer::before,
+.custom-shimmer::after {
+    transition: all 0.5s ease;
+    opacity: 0;
+    content: "";
+    border-radius: inherit;
+    position: absolute;
+    mix-blend-mode: color;
+    inset: var(--custom-inset);
+    pointer-events: none;
+}
+
+.custom-shimmer::before {
+    box-shadow: 0 0 calc(var(--custom-inset) * 0.1) 2px hsl(var(--custom-glow-hue) 20% 95%),
+        0 0 calc(var(--custom-inset) * 0.18) 4px hsl(var(--custom-glow-hue) 20% 80%),
+        0 0 calc(var(--custom-inset) * 0.33) 4px hsl(var(--custom-glow-hue) 50% 70%),
+        0 0 calc(var(--custom-inset) * 0.66) 5px hsl(var(--custom-glow-hue) 100% 70%);
+    z-index: -1;
+}
+
+.custom-shimmer::after {
+    box-shadow: inset 0 0 0 1px hsl(var(--custom-glow-hue) 70% 95%),
+        inset 0 0 2px 1px hsl(var(--custom-glow-hue) 100% 80%),
+        inset 0 0 5px 2px hsl(var(--custom-glow-hue) 100% 70%);
+    z-index: 2;
+}
+
+.custom-button .custom-text {
+    color: transparent;
+    background-clip: text;
+    background-color: var(--bg);
+    background-image: linear-gradient(120deg, transparent, hsla(var(--custom-glow-hue), 100%, 80%, 0.66) 40%, hsla(var(--custom-glow-hue), 100%, 90%, 0.9) 50%, transparent 52%);
+    background-repeat: no-repeat;
+    background-size: 300% 300%;
+    background-position: center 200%;
+}
+
+.custom-button:hover .custom-text,
+.custom-button.active .custom-text {
+    animation: custom-text 0.66s ease-in 1 both;
+}
+

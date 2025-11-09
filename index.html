@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="menu.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="interface">
+            <div class="logo">
+                <a href="#">
+                    <img src="logobe.png" alt="Logo" style="width: 230px; height: 100px; margin-left: 50px;">
+                </a>
+            </div> <!--Final logo-->
+            <nav class="menu-desktop">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#especialidades">Especialidade</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                </ul>
+
+            </nav>
+            <div class="btn-contato">
+                <a href="#contato">
+                    <button>Contato</button>
+                </a>
+                <!--menu mobile-->
+                
+            </div>
+
+            <div class="botaodarkmode">
+            <button id="darkToggle" class="dark-toggle" aria-label="Alternar modo">
+                <input type="checkbox" id="check" class="darkcheck">
+                <svg id="moonIcon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="36" height="36"
+                    aria-hidden="true">
+                    <defs>
+                        <linearGradient id="gradLogo" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#0000FF" />
+                            <stop offset="20%" stop-color="#007d9c" />
+                            <stop offset="40%" stop-color="#800080" />
+                            <stop offset="60%" stop-color="#FF69B4" />
+                            <stop offset="80%" stop-color="#0000FF" />
+                            <stop offset="90%" stop-color="#007d9c" />
+                            <stop offset="100%" stop-color="#800080" />
+                        </linearGradient>
+                    </defs>
+                    <path fill="#000000"
+                        d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6m0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708" />
+                </svg>
+                <svg id="sunIcon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="36" height="36"
+                    aria-hidden="true">
+                    <defs>
+                        <linearGradient id="gradLogo" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#0000FF" />
+                            <stop offset="20%" stop-color="#007d9c" />
+                            <stop offset="40%" stop-color="#800080" />
+                            <stop offset="60%" stop-color="#FF69B4" />
+                            <stop offset="80%" stop-color="#0000FF" />
+                            <stop offset="90%" stop-color="#007d9c" />
+                            <stop offset="100%" stop-color="#800080" />
+                        </linearGradient>
+                    </defs>
+                    <path fill="#000000"
+                        d="M6 .278a.77.77 0 0 1 .08.858 7.2 7.2 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277q.792-.001 1.533-.16a.79.79 0 0 1 .81.316.73.73 0 0 1-.031.893A8.35 8.35 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.75.75 0 0 1 6 .278M4.858 1.311A7.27 7.27 0 0 0 1.025 7.71c0 4.02 3.279 7.276 7.319 7.276a7.32 7.32 0 0 0 5.205-2.162q-.506.063-1.029.063c-4.61 0-8.343-3.714-8.343-8.29 0-1.167.242-2.278.681-3.286" />
+                    <path fill="#000000"
+                        d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.73 1.73 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.73 1.73 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.73 1.73 0 0 0 1.097-1.097zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.16 1.16 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.16 1.16 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732z" />
+                </svg>
+            </button>
+        </div>
+
+            <div class="btn-abrir-menu" id="btn-menu">
+                <img src="menu-aberto.png" alt="">
+            </div>
+            
+            <div class="menu-mobile" id="menu-mobile">
+                <div class="btn-fechar">
+                    <img src="simbolo-x.png" alt="">
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#especialidades">Especialidade</a></li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#projetos">Projetos</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+
+                </nav> <!--nav-->
+            </div> <!--mobile-->
+            <div class="overlay-menu" id="overlay-menu">
+
+            </div>
+
+        </div> <!--Final interface-->
+    </header>
+
+    <main>
+        <section class="toposite" id="inicio">
+            <div class="interface">
+                <div class="flex">
+                    <div class="txttoposite">
+                        <h1>TRANSFORMANDO IDEIAS EM REALIDADE DIGITAL<span>.</span></h1>
+                        <p>Criatividade e inovação andam lado a lado. Com uma combinação única de design impactante,
+                            funcionalidade intuitiva e otimização para resultados, estou pronto para criar a presença
+                            online dos seus sonhos</p>
+                        <div class="btn-contato">
+                            <a href="#contato"><button>Entre em contato</button></a>
+                        </div>
+                    </div><!--texto topo do site-->
+
+                    <div class="imgtoposite">
+                        <img src="bezin.png" width="400px" height="400px" style="border-radius:30%70%70%30%/30%30%70%70%; object-fit: cover; object-position: left;">
+                    </div><!--imagem topo do site-->
+                </div> <!--flex-->
+            </div> <!--interface-->
+        </section> <!--topo do site-->
+
+        <section class="especialidades" id="especialidades">
+            <div class="interface">
+                <h2 class="titulo">MINHAS <span>ESPECIALIDADES</span></h2>
+                <div class="flex">
+                    <div class="especialidadesbox">
+                        <img src="html.png" width="100px" height="100px">
+                        <h3>HTML</h3>
+                        <p>HTML uso para estruturar o conteúdo das páginas, organizando textos, imagens e links de forma correta.</p>
+                    </div>
+
+                    <div class="especialidadesbox">
+                        <img src="css-3.png" width="100px" height="100px">
+                        <h3>CSS</h3>
+                        <p>CSS serve para estilizar o site, deixando o visual mais bonito, com cores, fontes e layouts. </p>
+                    </div>
+
+                    <div class="especialidadesbox">
+                        <img src="js.png" width="100px" height="100px">
+                        <h3>Java Script</h3>
+                        <p>JavaScript dá interatividade às páginas, criando animações, validações e funções dinâmicas.</p>
+                    </div>
+                    
+                    <div class="especialidadesbox">
+                        <img src="simbolo-de-formato-de-arquivo-sql.png" width="100px" height="100px">
+                        <h3>My SQL</h3>
+                        <p>SQL utilizo para gerenciar bancos de dados, armazenando e consultando informações de forma organizada.</p>
+                    </div>
+
+                    <div class="especialidadesbox">
+                        <img src="do-sustenido.png" width="100px" height="100px">
+                        <h3>C#</h3>
+                        <p>C# aplico no desenvolvimento de sistemas e programas, usando lógica e interface com o usuário.</p>
+                    </div>
+
+                </div> <!--flex-->
+            </div> <!--interface-->
+        </section> <!--especialidades-->
+
+        <section class="sobre borda2" id="sobre">
+            <div class="interface">
+                <div class="flex">
+                    <div class="imgsobre">
+                        <img src="bezin2.png" style="border-radius: 30%70%/50%20%; width: 500px; height: 700px;">
+                    </div>
+
+                    <div class="txtsobre">
+                        <h2>MUITO PRAZER, <span>SOU BERNARDO ÂNGELO.</span></h2>
+                        <p>Meu nome é Bernardo Ângelo, tenho 17 anos e sou estudante do curso técnico do COTEMIG, onde estou começando no curso de Desenvolvimento Web & Mobile. Sou uma pessoa comunicativa, dedicada e sempre buscando aprender mais sobre tecnologia. Tenho inglês em nível intermediário, o que me ajuda bastante nos estudos e no contato com materiais em outras línguas.
+                            Além disso, sou atleta de futevôlei, um esporte que me ensina muito sobre foco, disciplina e trabalho em equipe. </p>
+                      
+                        <p>Desde pequeno, sempre fui apaixonado por tecnologia, principalmente por causa dos jogos. Passava horas jogando jogos como Minecraft, Valorant e GTA V, curioso para entender como tudo aquilo funcionava por trás das telas. Essa curiosidade me fez querer descobrir como os jogos eram feitos, como funcionavam os sites e aplicativos que eu usava todos os dias. Foi daí que surgiu meu interesse em desenvolvimento</p>
+                        <div class="btnsocial">
+                            <a href="https://wa.me/5531983836336"><button><img src="whatsapp.png" alt="whatsapp"
+                                        style="margin-top: 1px;" class="satu"></button></a>
+                            <a href="https://www.instagram.com/bernardoangelo.28/"><button><img src="instagram.png" alt="instagram"
+                                        style="margin-top: 1px;" class="satu"></button></a>
+                            <a href="https://github.com/Bernardo2A1-Cotemig"><button><img src="github.png" alt="github"
+                                        style="margin-top: 1px;" class="satu"></button></a>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div> <!--interface-->
+        </section> <!--sobre-->
+
+        <section class="projetos" id="projetos">
+            <div class="interface">
+                <h2 class="titulo">MEUS <span>PROJETOS</span></h2>
+                <div class="flex">
+                    <a href="#">
+                        <div class="img-port" style="background-image: url(projeto2.jpg);">
+                            <div class="overlay">Projeto 1</div>
+                        </div>
+                    </a>
+
+                    <a href="#">
+                        <div class="img-port" style="background-image: url(projeto2.jpg);">
+                            <div class="overlay">Projeto 2</div>
+                        </div>
+                    </a>
+
+                    <a href="#">
+                        <div class="img-port" style="background-image: url(projeto2.jpg);">
+                            <div class="overlay">Projeto 3</div>
+                        </div>
+                    </a>
+                </div> <!--flex-->
+            </div> <!--interface-->
+        </section> <!--projetos-->
+
+        <section class="formulario" id="contato">
+            <div class="interface">
+                <h2 class="titulo">ENTRE EM <span>CONTATO</span></h2>
+                <form action="#">
+                    <input type="text" placeholder="Seu Nome: " required>
+                    <input type="email" placeholder="Seu Email: " required>
+                    <input type="tel" placeholder="Seu Telefone: " required oninput="telefone_mask()" id="telefone">
+                    <textarea name="" id="" placeholder="Mensagem" required rows="10"></textarea>
+                    
+                    
+                        <button class="custom-button">
+                            <span class="custom-text">Enviar</span>
+                            <span class="custom-shimmer"></span>
+                        </button>
+                    
+                    
+                    
+                </form>
+            </div> <!--interface-->
+        </section> <!--formulario-->
+
+        <footer>
+            <div class="interface">
+                <div class="linha-footer">
+                    <div class="flex">
+                        <div class="logo-footer">
+                            <img src="logobe.png" alt="Logo" style="width: 250px; height: 100px;">
+                        </div>
+                        <div class="btnsocial">
+                            <a href="https://wa.me/5531983836336"><button><img src="whatsapp.png" alt="whatsapp"
+                                        style="margin-top: 1px;" class="satu"></button></a>
+                            <a href="https://www.instagram.com/bernardoangelo.28/"><button><img src="instagram.png" alt="instagram"
+                                        style="margin-top: 1px;" class="satu"></button></a>
+                            <a href="https://github.com/Bernardo2A1-Cotemig"><button><img src="github.png" alt="github"
+                                        style="margin-top: 1px;" class="satu"></button></a>
+                            
+                        </div> <!--btn-social-->
+                    </div>
+                </div> <!--linha-footer-->
+
+                <div class="linha-footer borda">
+                    <p><a href="mailto:12400688@aluno.cotemig.com.br">12400602@aluno.cotemig.com.br</a></p>
+                </div>
+            </div> <!--interface-->
+        </footer> <!--footer-->
+
+    </main>
+</body>
+
+</html>
